@@ -7,7 +7,7 @@ An analysis of gaming payment activity, monthly revenue drivers, paying user ret
 
 [View the interactive dashboard](https://public.tableau.com/app/profile/taisiia.gurova/viz/FINAL_PROJECT_1_5/Dashboard35)
 
-[![Dashboard](images/dashboard.png)](https://public.tableau.com/app/profile/taisiia.gurova/viz/FINAL_PROJECT_1_5/Dashboard35)
+[![Dashboard](images/Dashboard.png)](https://public.tableau.com/app/profile/taisiia.gurova/viz/FINAL_PROJECT_1_5/Dashboard35)
 
 ## Methodology
 
